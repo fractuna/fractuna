@@ -1,0 +1,400 @@
+{
+ "key": "6110216c",
+ "stars": 4,
+ "contributions": 41,
+ "repos": 25,
+ "followers": 21,
+ "languages": [
+  [
+   "Jupyter Notebook",
+   10013170
+  ],
+  [
+   "C",
+   208876
+  ],
+  [
+   "Go",
+   72045
+  ],
+  [
+   "C++",
+   28777
+  ],
+  [
+   "Python",
+   24071
+  ],
+  [
+   "GLSL",
+   23462
+  ],
+  [
+   "Vim Script",
+   21886
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 23,
+    "today": true
+   },
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 2
+ },
+ "pins": [
+  {
+   "name": "PDL",
+   "url": "https://github.com/fractuna/PDL",
+   "text": "PDL source code - Bash",
+   "fork": false,
+   "stars": 2,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "psplife",
+   "url": "https://github.com/fractuna/psplife",
+   "text": "PSP version of John Horton Conway's Game Of Life",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "2048",
+   "url": "https://github.com/fractuna/2048",
+   "text": "2048  rayllib+golang",
+   "fork": false,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "PDL",
+   "url": "https://github.com/fractuna/PDL",
+   "text": "PDL source code - Bash",
+   "fork": false,
+   "stars": 2,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "TicketMaster",
+   "url": "https://github.com/fractuna/TicketMaster",
+   "text": "Ticket System Discord bot",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "PDLP",
+   "url": "https://github.com/fractuna/PDLP",
+   "text": "PDL packages from users",
+   "fork": false,
+   "stars": 1,
+   "language": "Common Lisp",
+   "topics": []
+  },
+  {
+   "name": "Persona",
+   "url": "https://github.com/fractuna/Persona",
+   "text": "My personal virtual space 🧑‍💻🔭",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "personal-website"
+   ]
+  },
+  {
+   "name": "fractuna.github.io",
+   "url": "https://github.com/fractuna/fractuna.github.io",
+   "text": "My thoughts",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "unicode",
+   "url": "https://github.com/fractuna/unicode",
+   "text": "unicode (university code)",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "fractuna",
+   "url": "https://github.com/fractuna/fractuna",
+   "text": "My manual specification <3",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "dotfiles",
+   "url": "https://github.com/fractuna/dotfiles",
+   "text": "My daily dotfiles",
+   "fork": false,
+   "stars": 0,
+   "language": "GLSL",
+   "topics": []
+  },
+  {
+   "name": "2048",
+   "url": "https://github.com/fractuna/2048",
+   "text": "2048  rayllib+golang",
+   "fork": false,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "calc",
+   "url": "https://github.com/fractuna/calc",
+   "text": "Taori based calculator",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "mov-cli-files",
+   "url": "https://github.com/fractuna/mov-cli-files",
+   "text": "A mov-cli v4 plugin for playing Music or Videos stored on your device. - fix bug fork",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Lain",
+   "url": "https://github.com/fractuna/Lain",
+   "text": "Lain: A Minimal Lisp Dialect",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "blasterbot",
+   "url": "https://github.com/fractuna/blasterbot",
+   "text": "Source and GoldSrc Query Tool bot for telegram",
+   "fork": true,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "Huffpy",
+   "url": "https://github.com/fractuna/Huffpy",
+   "text": "A simple and fast Huffman encoding binding for python written in Rust",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "html2mmo",
+   "url": "https://github.com/fractuna/html2mmo",
+   "text": "Retro HTML base RPG maker",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "psplife",
+   "url": "https://github.com/fractuna/psplife",
+   "text": "PSP version of John Horton Conway's Game Of Life",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "Jash",
+   "url": "https://github.com/fractuna/Jash",
+   "text": "A simple and minimal shell emulator",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "maze",
+   "url": "https://github.com/fractuna/maze",
+   "text": "simple maze generator",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Ranmage",
+   "url": "https://github.com/fractuna/Ranmage",
+   "text": "A very simple image viewer website",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "sunsend",
+   "url": "https://github.com/fractuna/sunsend",
+   "text": "A simple and fast message board",
+   "fork": false,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "Rayboard",
+   "url": "https://github.com/fractuna/Rayboard",
+   "text": "Simple typing game with Raylib",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "vim",
+   "url": "https://github.com/fractuna/vim",
+   "text": "Neovim & vim personal configurations",
+   "fork": false,
+   "stars": 0,
+   "language": "Vim Script",
+   "topics": []
+  },
+  {
+   "name": "welainos",
+   "url": "https://github.com/fractuna/welainos",
+   "text": "Welcome Program for LainOS",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "PikiTerm",
+   "url": "https://github.com/fractuna/PikiTerm",
+   "text": "Read Wikipedia articles in terminal",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Base64EncodingCPP",
+   "url": "https://github.com/fractuna/Base64EncodingCPP",
+   "text": "Base64 Encoding C++",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  }
+ ]
+}
